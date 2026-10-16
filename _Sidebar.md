@@ -1,0 +1,16 @@
+**[Macsplorer manual](Home)**
+
+1. [Getting started](Getting-started)
+2. [The window at a glance](The-window-at-a-glance)
+3. [Getting around](Getting-around)
+4. [Choosing how files are shown](Choosing-how-files-are-shown)
+5. [Selecting files](Selecting-files)
+6. [Opening files](Opening-files)
+7. [Renaming](Renaming)
+8. [Copying, moving and deleting](Copying-moving-and-deleting)
+9. [Undo](Undo)
+10. [Properties](Properties)
+11. [Finding files](Finding-files)
+12. [Making it your own](Making-it-your-own)
+13. [Keyboard shortcuts](Keyboard-shortcuts)
+14. [Questions and answers](Questions-and-answers)
