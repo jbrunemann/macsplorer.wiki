@@ -9,7 +9,7 @@
 |---|---|
 | **Open** | Same as a double-click. |
 | **Show Package Contents** | For apps and other packages: shows the files inside them as a folder instead of opening them. **Back** returns to where you were. |
-| **Open With** | Pick another app to open the file with. The apps that can open it are listed with their icons. **Choose Program...** lets you pick any app. |
+| **Open With** | Pick another app to open the file with. The apps that can open it are listed with their icons. **Choose Program...** opens a list where you pick an app, or use **Other...** for any app on your Mac. Tick **Always use this program to open these files** and double-clicking that kind of file (all `.jpg` and `.jpeg` files, say) opens it with that app from then on, in Macsplorer only. Finder isn't affected. |
 | **Show in Finder** | Opens a Finder window with the item selected. |
 | **Open in Terminal** | For folders: opens a Terminal window in that folder. Also in the Folders pane's menu, and in the menu for empty space (for the open folder). |
 | **Eject** | For disks and drives: safely disconnects them. |
@@ -20,7 +20,7 @@
 
 <img src="images/open-with-menu.png" alt="The Open With list" width="900">
 
-Right-click an empty spot in the list for **Paste**, **Move Here**, **Refresh**, and **Properties** of the folder you're in.
+Right-click an empty spot in the list for **Paste**, **Move Here**, **Refresh**, **New**, and **Properties** of the folder you're in. **New › Folder** makes a folder called New Folder (or New Folder (2) and so on if that name is taken) and lets you type its name right away.
 
 ---
 

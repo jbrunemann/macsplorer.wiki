@@ -8,7 +8,7 @@
 
 **More windows.** Choose **File › New Window** (⌘E, or ⌘N) to open a second window, for example to copy files from one folder to another. Each new window opens on the folder you're in and appears slightly offset from the one before.
 
-**Closing.** Click the **×** in the top right corner, choose **File › Close**, or press ⌘Q.
+**Closing.** Click the red dot in the top left corner or the **×** in the top right corner, choose **File › Close**, or press ⌘Q.
 
 ---
 

@@ -4,14 +4,14 @@ From top to bottom:
 
 | Part | What it does |
 |---|---|
-| **Title bar** | Shows the name of the folder you're in. Drag it to move the window. The buttons on the right minimize, maximize and close the window, and double-clicking the bar also maximizes it. |
+| **Title bar** | Shows the name of the folder you're in. Drag it to move the window. The red dot at the far left closes the window, as on other Mac windows. The buttons on the right minimize, maximize and close the window, and double-clicking the bar also maximizes it. |
 | **Menu bar** | File, Edit, View and Help. |
 | **Toolbar** | Back, Forward, Up, Folders, Refresh, Undo and Views. Hold the pointer over a button to see what it does and its shortcut. |
 | **Address bar** | The path to the current folder. You can click any part of it. |
 | **Search box** | To the right of the address bar. Shows only the items whose name contains what you type. |
 | **Folders pane** | On the left: your favorite places, your disks, and all the folders on them as a tree. |
 | **File list** | On the right: the contents of the current folder. |
-| **Status bar** | At the bottom: how many items there are, how big they are, how much free space the disk has, and your computer's name. Inside a Git repository it also shows the branch and the state of the repository (see [Git repositories](The-window-at-a-glance#git-repositories)). |
+| **Status bar** | At the bottom: how many items there are, how big they are, how much free space the disk has, and your computer's name. Inside a Git repository it also shows the branch and the state of the repository (see [Git repositories](The-window-at-a-glance#git-repositories)). Drag the ridged corner at its right end to make the window bigger or smaller. |
 
 ### Git repositories
 

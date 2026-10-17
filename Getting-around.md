@@ -23,7 +23,7 @@ The small **›** after each folder opens a list of the folders inside it, so yo
 
 <img src="images/chevron-menu.png" alt="The list of subfolders under the › in the address bar" width="500">
 
-To type a path instead, click the empty space in the address bar or press ⌘L (F4 and ⌥D work too), type the location and press Enter (or click **Go**). A **~** at the start stands for your home folder, so `~/Documents` takes you to your Documents folder. Press Esc to stop typing and go back to the clickable path.
+To type a path instead, click the empty space in the address bar or press ⌘L (F4 and ⌥D work too), type the location and press Enter (or click **Go**). A **~** at the start stands for your home folder, so `~/Documents` takes you to your Documents folder. Quotes around a pasted path, as Terminal or **Copy as Path** add them, are left out. If you type the path of a file, Macsplorer opens the folder that holds it and selects the file. Press Esc to stop typing and go back to the clickable path.
 
 ### Back, Forward and Up
 
