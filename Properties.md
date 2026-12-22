@@ -11,7 +11,7 @@ The window shows:
 - **Location**: the folder it is in.
 - **Size**: for a folder, the total of everything inside it, plus how many files and folders it **Contains**. Big folders take a moment to count. The numbers go up while it counts.
 - **Created, Modified, Accessed**: when the item was made, last changed and last opened.
-- **Permissions**: who may **Read** the item, **Write** (change) it, and **Execute** it (run it as a program). "Owner" is you, "Group" is a group of users on your Mac, and "Others" is everyone else. Check or uncheck the boxes to change them.
+- **Permissions**: who may **Read** the item, **Write** (change) it, and **Execute** it (run it as a program). "Owner" is you, "Group" is a group of users on your Mac, and "Others" is everyone else. Check or uncheck the boxes to change them. For a folder, once you have changed a box, **Apply to all subfolders and files** becomes available: check it and click **OK** or **Apply** to make the same change to everything inside the folder (a box you turned on is turned on there too, a box you turned off is turned off there too; the other boxes stay as they are, and a file only gets **Execute** if it could already be run). Links inside are left alone. Big folders take a moment, and the status bar says when it is done or what failed.
 
 Click **OK** to save your changes and close the window, **Apply** to save them and keep it open, or **Cancel** to close without saving.
 
@@ -35,7 +35,7 @@ A folder's Properties window has a second tab, **Customize**, where you give the
 
 <img src="images/color-dialog.png" alt="The Color window with Define Custom Colors open" width="470">
 
-Click **OK** or **Apply** to save. Macsplorer always draws the Windows 2000 folder, in the color you picked and with the emblem on it; Finder draws its own look. **Large Icons** also shows the emblem; **List** and **Details** show only the color, and the **Folders** pane always shows the plain yellow folder. The tab isn't there for apps or other packages.
+Click **OK** or **Apply** to save. Macsplorer always draws the Windows 2000 folder, in the color you picked and with the emblem on it; Finder draws its own look. **Large Icons** also shows the emblem; **List** and **Details** show only the color, and in the **Folders** pane the folders under **Favorites** show just the emblem, on the plain yellow folder (no color). The tab isn't there for apps or other packages.
 
 On Linux the tab has colors only: no emblem, and no Finder. A colored folder is the yellow folder in its color. The color is kept with the folder itself, so it stays when you move or copy the folder within Macsplorer, but some disks (USB sticks formatted for Windows, some network drives) can't keep it; Macsplorer then says so in the status bar.
 

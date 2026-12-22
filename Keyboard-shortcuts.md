@@ -11,7 +11,9 @@ You can use Macsplorer without the mouse. **Tab** moves from the file list to th
 | ⌘↑ or ⌥↑ | Up to the containing folder |
 | Tab or F6 | Go to the next part of the window (⇧ goes back) |
 | ⌘L or F4 or ⌥D | Type a location in the address bar |
-| ⌘F or F3 | Search this folder |
+| ⌘F or F3 or / | Search this folder (in the box: Enter or ↓ to the list, Esc clears it) |
+| ⇧⌘G | Go To Folder: jump to a folder by a few letters of its name |
+| ? or F1 | Show this list of shortcuts in a window |
 | ⌘R or F5 | Refresh |
 | Arrow keys | Move the selection (in the tree: → unfolds, ← folds) |
 | Home, End, Page Up, Page Down | First item, last item, a pageful up or down |
@@ -33,6 +35,7 @@ You can use Macsplorer without the mouse. **Tab** moves from the file list to th
 | ⌥⌘V | Move Here (paste as a move) |
 | ⌘⌥C | Copy as Path |
 | ⌦ or ⌘⌫ | Move to Trash |
+| ⇧⌦ or ⌥⌘⌫ | Delete for good (asks first) |
 | ⌘Z | Undo |
 | ⌘I | Properties |
 
@@ -48,4 +51,4 @@ On Linux, use Ctrl wherever this manual says ⌘.
 
 ---
 
-[← Making it your own](Making-it-your-own) · [Contents](Home) · [Questions and answers →](Questions-and-answers)
+[← Making it your own](Making-it-your-own) · [Contents](Home) · [Linux and Android →](Linux-and-Android)

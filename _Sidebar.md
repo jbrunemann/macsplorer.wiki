@@ -13,4 +13,5 @@
 11. [Finding files](Finding-files)
 12. [Making it your own](Making-it-your-own)
 13. [Keyboard shortcuts](Keyboard-shortcuts)
-14. [Questions and answers](Questions-and-answers)
+14. [Linux and Android](Linux-and-Android)
+15. [Questions and answers](Questions-and-answers)

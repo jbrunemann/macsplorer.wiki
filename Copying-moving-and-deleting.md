@@ -68,6 +68,12 @@ Finder has no Cut. Items you cut in Macsplorer are pasted as copies in Finder; t
 
 Select the items and press the forward **Delete** key (⌦), press ⌘⌫, or choose **Edit › Delete**. They go to the Trash, just as in Finder, so you can get them back with Undo or from the **Trash** in the Folders pane.
 
+#### Deleting for good
+
+To skip the Trash, hold **Shift** while you press Delete (⇧⌦) or hold Shift while a menu is open: **Delete** in the Edit menu and in an item's menu then reads **Delete Permanently** (⇧⌦), as Finder's Move to Trash turns into Delete Immediately when you hold Option. Windows Explorer uses Shift for this too. On a Mac, ⌥⌘⌫ (Finder's Delete Immediately) does the same. Macsplorer always asks "Are you sure you want to delete…?" first, and if you say Yes the items are gone: they don't go to the Trash and **Undo** can't bring them back.
+
+A big folder takes a while. A **Deleting...** window with a progress bar and **Cancel** appears after a second. Macsplorer removes many files at once, so it is usually quicker than `rm -rf`. Cancel stops where it is; what was already deleted stays deleted. If an item can't be deleted (a locked folder, say) the delete stops there and the status bar names the item.
+
 macOS keeps the Trash private. The first time you open it, Macsplorer may say "Operation not permitted". To allow it, open **System Settings › Privacy & Security › Full Disk Access**, switch on Macsplorer (or the terminal you started it from), and start Macsplorer again.
 
 ---
