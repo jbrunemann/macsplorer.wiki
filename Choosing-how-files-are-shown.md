@@ -20,7 +20,7 @@ The available columns are:
 | Column | Shows |
 |---|---|
 | **Name** | The item's name. This one is always shown. |
-| **Size** | How big a file is. Folders are left blank. |
+| **Size** | How big a file is. Folders are left blank unless you turn on **View › Calculate folder sizes**. |
 | **Type** | What kind of file it is, for example "Plain Text Document". |
 | **Modified** | When it was last changed. |
 | **Attributes** | Who may read, change or run it (see [Properties](Properties)). |
